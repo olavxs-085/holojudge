@@ -957,6 +957,34 @@ body.sim-aberto{overflow:hidden}
 .sim-cab.eu .sim-mao{height:116px;padding:6px 2px 2px}
 .sim-cab.eu .sim-carta.mao{height:104px}
 @media (min-width:700px){.sim-tab{grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr)}.sim-carta.unid{width:calc((100% - 12px)/3);max-width:84px}.sim-cab.eu .sim-mao{justify-content:center}}
+/* simulador: carta escolhida, histórico, desfazer */
+.sim-top{grid-template-columns:44px 1fr auto}
+.sim-top-dir{display:flex;gap:6px}
+.sim-top-dir .icon-btn[disabled]{opacity:.35}
+.sim-acao{position:absolute;inset:0;z-index:10;display:grid;place-items:center;padding:18px;background:rgba(2,3,8,.86);backdrop-filter:blur(5px)}
+.sim-acao-c{display:grid;gap:12px;justify-items:center;width:min(100%,380px)}
+.sim-acao-c img{max-width:100%;max-height:58dvh;border-radius:12px;box-shadow:0 0 30px rgba(128,224,255,.35)}
+.sim-acao-c img.deitada{max-height:40dvh}
+.sim-acao-nome{font-family:var(--tit);font-size:26px;text-transform:uppercase;padding:40px 20px;border:1px solid var(--line)}
+.sim-acao-dica{margin:0;padding:10px 14px;border:1px solid var(--verde);background:rgba(3,14,10,.95);font-size:14px;line-height:1.35}
+.sim-acao-dica b{color:var(--verde)}
+.sim-acao-bot{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;width:100%}
+.sim-acao-bot .btn{min-height:52px;font-size:17px}
+.sim-falha-t{margin:6px 0 0;font-family:var(--tit);font-size:24px;text-transform:uppercase;color:var(--holo)}
+.sim-falha{max-width:340px;text-align:center;color:var(--branco);padding:0 18px}
+.sim-hist{margin-top:16px;padding:16px 18px;display:grid;gap:10px}
+.sim-hist h3{margin:0;font-family:var(--tit);font-size:18px;text-transform:uppercase;letter-spacing:.04em}
+.sim-hist-niveis{display:flex;flex-wrap:wrap;gap:10px}
+.sim-hist-niveis div{display:flex;align-items:center;gap:8px}
+.sim-hist-niveis .sim-selo{height:30px;font-size:12px;padding:0 8px}
+.sim-hist-niveis b{font-family:var(--tit);font-size:17px}
+.sim-hist ol{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.sim-hist li{display:grid;grid-template-columns:auto 1fr;column-gap:8px;font-size:14px}
+.sim-hist li i{font-style:normal;font-family:var(--tit);font-weight:700;text-transform:uppercase;font-size:13px}
+.sim-hist li i.v{color:var(--verde)}
+.sim-hist li i.d{color:var(--verm)}
+.sim-hist li small{grid-column:2;color:var(--cinza);font-size:12px}
+.sim-carta,.sim-base,.sim-lider{-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
 
 .boot{min-height:100dvh;display:grid;place-items:center;align-content:center;gap:10px;color:#9AA0AA;font-family:Barlow,sans-serif}
 .boot b{font-family:"Barlow Condensed",sans-serif;color:#80E0FF;font-weight:800;font-size:28px;letter-spacing:.06em;text-transform:uppercase}</style>
